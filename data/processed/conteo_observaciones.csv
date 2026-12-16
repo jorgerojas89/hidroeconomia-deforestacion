@@ -1,0 +1,23 @@
+especificacion,obs,unidades,unidades_embalse,unidades_filo,sistemas_A,sistemas_B,nota
+"Base, medida A (acumulado)",538,26,14.0,12.0,10.0,14.0,"todas las unidad-año en operación con datos, incluidos años parciales"
+"Base, medida B (flujo)",538,26,14.0,12.0,10.0,14.0,
+"Principal A, muestra de estimación (obs_principal)",524,26,14.0,12.0,10.0,14.0,"sin años parciales (decisión T6, 18-nov)"
+"Principal B, muestra de estimación",524,26,14.0,12.0,10.0,14.0,
+Robustez: con años parciales (fc_horas_operacion),538,26,14.0,12.0,10.0,14.0,
+Robustez: sin Miel I 2001–2013,513,26,14.0,12.0,10.0,14.0,
+"Rezagos 1–3, medida A",524,26,14.0,12.0,10.0,14.0,
+"Rezagos 1–3, medida B",480,26,14.0,12.0,10.0,14.0,pierde 2001–2003
+"Placebo adelanto 1, medida A",499,26,14.0,12.0,10.0,14.0,pierde 2024
+"Placebo adelantos 1–3, medida A",450,25,13.0,12.0,10.0,13.0,pierde 2022–2024
+Sin años de El Niño (4.3.5),385,25,13.0,12.0,10.0,13.0,
+Sin FC > 1 (4.3.8),513,26,14.0,12.0,10.0,14.0,
+Sin años con meses sin registro,471,26,14.0,12.0,10.0,14.0,
+Fuente alterna SMByC 2013–2024 (4.3.7),291,26,14.0,12.0,10.0,14.0,falta la serie SMByC
+Regulación continua (secundaria),500,25,13.0,12.0,10.0,14.0,sin Ínsula
+"Caudales 4.3.6 (usar_prueba_mecanismo, año completo)",349,17,13.0,4.0,8.0,9.0,
+Caudales 4.3.6 sin hueco del Chinchiná,349,17,13.0,4.0,8.0,9.0,
+"Mensual, todos los meses",6366,26,14.0,12.0,10.0,14.0,
+"Mensual, época seca propia de la cuenca (4 meses) — principal",2114,26,14.0,12.0,10.0,14.0,
+"Mensual, época seca nacional dic–mar — robustez",2117,26,14.0,12.0,10.0,14.0,
+"Mensual, sin meses sin registro",6192,26,14.0,12.0,10.0,14.0,
+Regresión por unidad (4.3.9): años por unidad,524,26,,,,,"mín 2 (ITUANGO), mediana 23, máx 24; unidades con < 10 años: EL QUIMBO, ITUANGO, PORCE III MENOR"
