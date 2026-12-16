@@ -3,6 +3,10 @@
 **El efecto de la deforestación en la generación de energía hidroeléctrica: evidencias en el territorio colombiano**
 Tesis de Maestría en Economía · Universidad del Rosario · 2019 · Jorge Enrique Rojas Sánchez
 
+> **Aviso (diciembre de 2026).** Los resultados de 2019 que se describen aquí no se confirmaron al corregir los datos y el análisis. Las cifras de pérdida de energía y de valor por hectárea no deben usarse. La versión revisada está en la rama [`tesis-2.0`](https://github.com/jorgerojas89/hidroeconomia-deforestacion/tree/tesis-2.0).
+>
+> **Notice (December 2026).** The 2019 results described here were not confirmed after correcting the data and the analysis. The figures for energy loss and value per hectare should not be used. The revised version is in the [`tesis-2.0`](https://github.com/jorgerojas89/hidroeconomia-deforestacion/tree/tesis-2.0) branch.
+
 🗺️ **Visor interactivo:** https://jorgerojas89.github.io/hidroeconomia-deforestacion/
 
 
